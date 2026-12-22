@@ -2,5 +2,5 @@ url: https://github.com/kevin93127/dsh-multi-agent-preset-manager
 name: kevin93127/dsh-multi-agent-preset-manager
 category: workflow
 description:
-  en: 'Hierarchical multi-agent preset manager for DeepSeek Harness: editable templates for four teams, template-scoped delegation and tool guards, collapsible requirement trees bound to minimum deliverable shared tasks, and an evidence-first requirements-analysis workflow with read-only verification and independent review.'
-  zh: 用可编辑模板管理 DeepSeek Harness 的主代理与子代理角色，内置软件开发、WEB UI设计、软件测试、需求分析四套团队，按模板隔离角色委派与工具权限；主代理将需求拆成可展开的层级任务树，叶子绑定最小可交付、可独立验收的真实共享任务；内置先核实后拆解的需求分析流程、只读核实与独立评审。
+  en: 'Hierarchical multi-agent preset manager for DeepSeek Harness: editable templates for four teams, template-scoped delegation and tool guards, collapsible requirement trees bound to shared tasks, an evidence-first requirements-analysis workflow, and a standards-first software-testing lifecycle with independent verification, fix and regression roles.'
+  zh: 用可编辑模板管理 DeepSeek Harness 的主代理与子代理角色，内置软件开发、WEB UI设计、软件测试、需求分析四套团队，按模板隔离角色委派与工具权限；主代理将需求拆成层级任务树；内置先核实后拆解的需求分析流程，以及标准先行、执行/复验/修复/回归独立的软件测试流程。
